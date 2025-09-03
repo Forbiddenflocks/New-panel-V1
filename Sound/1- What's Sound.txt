@@ -1,0 +1,9 @@
+What does Sound.bat do?
+
+It disables/deletes the services and apps below using Nsudo! 
+1. RtkAudioUniversalService + RtkAudUService64.exe
+2. SECOMNService + SECOMN64.exe, SECOCL64.exe, and SECCNH64.exe 
+3. VSSrv + VSHelper.exe and VSSrv.exe
+
+Sound Link: https://github.com/QuakedK/Oneclick/blob/main/Downloads/Sound.bat
+Nsudo Link: https://github.com/M2TeamArchived/NSudo/releases/tag/9.0-Preview1

@@ -1,0 +1,9 @@
+What does AMD.bat do?
+
+It disables the services below using Nsudo! 
+1. AMD Crash Defender Service 
+2. AMD External Events Utility Service
+3. AUEPLauncher Service 
+
+AMD Link: https://github.com/QuakedK/Oneclick/blob/main/Downloads/AMD.bat
+Nsudo Link: https://github.com/M2TeamArchived/NSudo/releases/tag/9.0-Preview1

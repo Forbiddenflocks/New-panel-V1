@@ -1,0 +1,12 @@
+What does NSudoLG.exe do?
+
+It helps do/disables things with highest possible privileges aka TrustedInstaller.
+Some services may need elevated privileges to be disabled but using NSudo you can get around that!
+
+Nsudo Link: https://github.com/M2TeamArchived/NSudo/releases/tag/9.0-Preview1
+
+
+
+
+
+

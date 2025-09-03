@@ -1,0 +1,9 @@
+What does Orca.bat do?
+
+It disables UpdateOrchestrator task with highest possible privileges aka NSudo/TrustedInstaller to do so!
+
+Orca Link: https://github.com/QuakedK/Oneclick/blob/main/Downloads/Orca.bat
+Nsudo Link: https://github.com/M2TeamArchived/NSudo/releases/tag/9.0-Preview1
+
+
+
